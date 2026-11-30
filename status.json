@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-30T19:55:01Z",
+  "lastUpdated": "2026-11-30T19:56:00Z",
   "stats": {
-    "created14d": 196,
-    "created28d": 384,
+    "created14d": 197,
+    "created28d": 385,
     "resolved14d": 183,
     "resolved28d": 379,
-    "actionable": 29,
+    "actionable": 30,
     "pendingOnHold": 30
   },
   "trend": {
@@ -16,13 +16,13 @@
   "statusBreakdown": {
     "pendingCustomer": 21,
     "onHold": 9,
-    "open": 16,
+    "open": 17,
     "backlog": 0,
     "workInProgress": 2,
     "escalated": 11
   },
   "workload": {
-    "count": 18,
+    "count": 19,
     "level": "ELEVATED",
     "color": "yellow"
   },
