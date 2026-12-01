@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T23:32:00Z",
+  "lastUpdated": "2026-12-01T23:33:00Z",
   "stats": {
-    "created14d": 207,
-    "created28d": 396,
+    "created14d": 208,
+    "created28d": 397,
     "resolved14d": 192,
     "resolved28d": 398,
     "actionable": 25,
-    "pendingOnHold": 41
+    "pendingOnHold": 42
   },
   "trend": {
     "labels": ["Nov 4", "Nov 5", "Nov 6", "Nov 7", "Nov 8", "Nov 9", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 15", "Nov 16", "Nov 17", "Nov 18", "Nov 19", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1"],
@@ -15,7 +15,7 @@
   },
   "statusBreakdown": {
     "pendingCustomer": 27,
-    "onHold": 14,
+    "onHold": 15,
     "open": 8,
     "backlog": 0,
     "workInProgress": 3,
