@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-01T20:40:00Z",
+  "lastUpdated": "2026-12-01T20:41:00Z",
   "stats": {
     "created14d": 205,
     "created28d": 391,
     "resolved14d": 186,
     "resolved28d": 392,
-    "actionable": 30,
+    "actionable": 31,
     "pendingOnHold": 32
   },
   "trend": {
@@ -18,11 +18,11 @@
     "onHold": 7,
     "open": 13,
     "backlog": 0,
-    "workInProgress": 3,
+    "workInProgress": 4,
     "escalated": 14
   },
   "workload": {
-    "count": 16,
+    "count": 17,
     "level": "NORMAL",
     "color": "green"
   },
