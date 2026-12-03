@@ -1,35 +1,35 @@
 {
-  "lastUpdated": "2026-12-03T17:25:00Z",
+  "lastUpdated": "2026-12-03T17:26:01Z",
   "stats": {
     "created14d": 204,
     "created28d": 412,
-    "resolved14d": 174,
-    "resolved28d": 410,
-    "actionable": 27,
+    "resolved14d": 175,
+    "resolved28d": 411,
+    "actionable": 26,
     "pendingOnHold": 38
   },
   "trend": {
     "labels": ["Nov 6", "Nov 7", "Nov 8", "Nov 9", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 15", "Nov 16", "Nov 17", "Nov 18", "Nov 19", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3"],
     "created": [17, 1, 1, 25, 14, 6, 14, 32, 4, 0, 26, 25, 27, 30, 15, 1, 6, 23, 28, 11, 0, 1, 2, 2, 34, 28, 29, 3],
-    "resolved": [22, 6, 6, 20, 15, 6, 18, 30, 6, 2, 28, 20, 27, 33, 12, 1, 2, 22, 22, 20, 3, 2, 6, 5, 23, 15, 30, 14]
+    "resolved": [22, 6, 6, 20, 15, 6, 18, 30, 6, 2, 28, 20, 27, 33, 12, 1, 2, 22, 22, 20, 3, 2, 6, 5, 23, 15, 30, 15]
   },
   "statusBreakdown": {
     "pendingCustomer": 29,
     "onHold": 9,
     "open": 10,
     "backlog": 0,
-    "workInProgress": 8,
+    "workInProgress": 7,
     "escalated": 9
   },
   "workload": {
-    "count": 18,
-    "level": "ELEVATED",
-    "color": "yellow"
+    "count": 17,
+    "level": "NORMAL",
+    "color": "green"
   },
   "sysadminWorkload": {
     "count": 9,
     "level": "HIGH",
     "color": "orange"
   },
-  "presence": [{"name": "Jona Monette", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Levi Lawson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Jake Tiffany", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 11}, {"name": "Hyrum Heelis", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 4}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": true, "assignedActionable": 2}]
+  "presence": [{"name": "Jona Monette", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Levi Lawson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 0}, {"name": "Jake Tiffany", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 11}, {"name": "Hyrum Heelis", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 4}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": true, "assignedActionable": 2}]
 }
