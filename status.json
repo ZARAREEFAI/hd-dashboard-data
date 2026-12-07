@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T23:38:00Z",
+  "lastUpdated": "2026-12-07T23:39:00Z",
   "stats": {
     "created14d": 199,
     "created28d": 423,
     "resolved14d": 203,
     "resolved28d": 421,
-    "actionable": 17,
+    "actionable": 18,
     "pendingOnHold": 43
   },
   "trend": {
@@ -19,7 +19,7 @@
     "open": 2,
     "backlog": 0,
     "workInProgress": 3,
-    "escalated": 12
+    "escalated": 13
   },
   "workload": {
     "count": 5,
@@ -27,9 +27,9 @@
     "color": "green"
   },
   "sysadminWorkload": {
-    "count": 12,
-    "level": "HIGH",
-    "color": "orange"
+    "count": 13,
+    "level": "CRITICAL",
+    "color": "red"
   },
   "presence": [{"name": "Jona Monette", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 0}, {"name": "Levi Lawson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Jake Tiffany", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 2}, {"name": "Hyrum Heelis", "availability": "Busy", "activity": "InACall", "outOfOffice": false, "assignedActionable": 7}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 0}]
 }
