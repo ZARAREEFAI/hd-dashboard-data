@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T15:07:00Z",
+  "lastUpdated": "2026-12-10T15:08:00Z",
   "stats": {
     "created14d": 207,
     "created28d": 445,
@@ -16,18 +16,18 @@
   "statusBreakdown": {
     "pendingCustomer": 27,
     "onHold": 20,
-    "open": 10,
+    "open": 9,
     "backlog": 0,
     "workInProgress": 0,
-    "escalated": 11
+    "escalated": 12
   },
   "workload": {
-    "count": 10,
+    "count": 9,
     "level": "NORMAL",
     "color": "green"
   },
   "sysadminWorkload": {
-    "count": 11,
+    "count": 12,
     "level": "HIGH",
     "color": "orange"
   },
