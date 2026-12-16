@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-16T19:01:01Z",
+  "lastUpdated": "2026-12-16T19:02:00Z",
   "stats": {
     "created14d": 224,
     "created28d": 441,
     "resolved14d": 205,
     "resolved28d": 399,
-    "actionable": 26,
+    "actionable": 25,
     "pendingOnHold": 43
   },
   "trend": {
     "labels": ["Nov 19", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 12", "Dec 13", "Dec 14", "Dec 15", "Dec 16"],
     "created": [30, 15, 1, 6, 23, 28, 11, 0, 1, 2, 2, 34, 28, 29, 21, 18, 0, 1, 25, 25, 20, 16, 18, 2, 1, 28, 24, 13],
-    "resolved": [33, 12, 1, 2, 22, 22, 21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 23, 4]
+    "resolved": [33, 12, 1, 2, 22, 22, 21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 23, 5]
   },
   "statusBreakdown": {
     "pendingCustomer": 27,
@@ -19,7 +19,7 @@
     "open": 18,
     "backlog": 0,
     "workInProgress": 0,
-    "escalated": 8
+    "escalated": 7
   },
   "workload": {
     "count": 18,
@@ -27,9 +27,9 @@
     "color": "yellow"
   },
   "sysadminWorkload": {
-    "count": 8,
-    "level": "HIGH",
-    "color": "orange"
+    "count": 7,
+    "level": "ELEVATED",
+    "color": "yellow"
   },
   "presence": [{"name": "Jona Monette", "availability": "Busy", "activity": "Busy", "outOfOffice": false, "assignedActionable": 2}, {"name": "Levi Lawson", "availability": "Busy", "activity": "Busy", "outOfOffice": false, "assignedActionable": 3}, {"name": "Jake Tiffany", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 6}, {"name": "Hyrum Heelis", "availability": "Busy", "activity": "Busy", "outOfOffice": false, "assignedActionable": 2}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 2}]
 }
