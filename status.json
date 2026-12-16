@@ -1,28 +1,28 @@
 {
-  "lastUpdated": "2026-12-16T20:57:00Z",
+  "lastUpdated": "2026-12-16T20:58:00Z",
   "stats": {
-    "created14d": 221,
-    "created28d": 434,
+    "created14d": 222,
+    "created28d": 435,
     "resolved14d": 209,
     "resolved28d": 403,
-    "actionable": 19,
+    "actionable": 20,
     "pendingOnHold": 46
   },
   "trend": {
     "labels": ["Nov 19", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 12", "Dec 13", "Dec 14", "Dec 15", "Dec 16"],
     "created": [30, 15, 1, 6, 23, 28, 11, 0, 1, 2, 2, 34, 28, 29, 21, 18, 0, 1, 25, 25, 20, 16, 18, 2, 1, 28, 24, 14],
-    "resolved": [33, 12, 1, 2, 22, 22, 21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 23, 8]
+    "resolved": [33, 12, 1, 2, 22, 22, 21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 23, 9]
   },
   "statusBreakdown": {
     "pendingCustomer": 26,
     "onHold": 20,
-    "open": 8,
+    "open": 9,
     "backlog": 0,
     "workInProgress": 4,
     "escalated": 7
   },
   "workload": {
-    "count": 12,
+    "count": 13,
     "level": "NORMAL",
     "color": "green"
   },
