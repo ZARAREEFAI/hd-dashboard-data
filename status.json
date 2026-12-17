@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:04:00Z",
+  "lastUpdated": "2026-12-17T23:05:00Z",
   "stats": {
     "created14d": 221,
     "created28d": 421,
@@ -16,9 +16,9 @@
   "statusBreakdown": {
     "pendingCustomer": 28,
     "onHold": 26,
-    "open": 3,
+    "open": 2,
     "backlog": 0,
-    "workInProgress": 0,
+    "workInProgress": 1,
     "escalated": 10
   },
   "workload": {
