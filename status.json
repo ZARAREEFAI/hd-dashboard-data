@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-21T16:35:01Z",
+  "lastUpdated": "2026-12-21T16:36:00Z",
   "stats": {
-    "created14d": 232,
-    "created28d": 435,
+    "created14d": 230,
+    "created28d": 433,
     "resolved14d": 201,
     "resolved28d": 404,
-    "actionable": 40,
+    "actionable": 38,
     "pendingOnHold": 36
   },
   "trend": {
     "labels": ["Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 12", "Dec 13", "Dec 14", "Dec 15", "Dec 16", "Dec 17", "Dec 18", "Dec 19", "Dec 20", "Dec 21"],
-    "created": [28, 11, 0, 1, 2, 2, 34, 28, 29, 21, 18, 0, 1, 25, 25, 20, 16, 17, 2, 1, 28, 23, 27, 16, 28, 7, 1, 3],
+    "created": [28, 11, 0, 1, 2, 2, 34, 28, 29, 21, 18, 0, 1, 25, 25, 20, 16, 17, 2, 1, 28, 23, 27, 16, 28, 5, 1, 3],
     "resolved": [22, 21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 24, 12, 24, 27, 5, 3, 9]
   },
   "statusBreakdown": {
     "pendingCustomer": 25,
     "onHold": 11,
-    "open": 26,
+    "open": 24,
     "backlog": 0,
     "workInProgress": 0,
     "escalated": 14
   },
   "workload": {
-    "count": 26,
-    "level": "HIGH",
-    "color": "orange"
+    "count": 24,
+    "level": "ELEVATED",
+    "color": "yellow"
   },
   "sysadminWorkload": {
     "count": 14,
