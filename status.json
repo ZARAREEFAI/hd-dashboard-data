@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T23:30:01Z",
+  "lastUpdated": "2026-12-22T23:31:00Z",
   "stats": {
     "created14d": 212,
     "created28d": 407,
@@ -14,8 +14,8 @@
     "resolved": [21, 3, 2, 6, 5, 24, 15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 24, 12, 24, 27, 5, 3, 15, 11]
   },
   "statusBreakdown": {
-    "pendingCustomer": 26,
-    "onHold": 19,
+    "pendingCustomer": 25,
+    "onHold": 20,
     "open": 8,
     "backlog": 0,
     "workInProgress": 0,
