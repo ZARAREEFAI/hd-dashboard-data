@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T17:14:00Z",
+  "lastUpdated": "2026-12-28T17:15:00Z",
   "stats": {
     "created14d": 155,
     "created28d": 397,
     "resolved14d": 143,
     "resolved28d": 366,
-    "actionable": 36,
-    "pendingOnHold": 33
+    "actionable": 37,
+    "pendingOnHold": 32
   },
   "trend": {
     "labels": ["Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 12", "Dec 13", "Dec 14", "Dec 15", "Dec 16", "Dec 17", "Dec 18", "Dec 19", "Dec 20", "Dec 21", "Dec 22", "Dec 23", "Dec 24", "Dec 25", "Dec 26", "Dec 27", "Dec 28"],
@@ -14,15 +14,15 @@
     "resolved": [15, 30, 32, 16, 3, 5, 28, 12, 15, 23, 19, 3, 7, 20, 24, 12, 24, 27, 5, 3, 15, 9, 6, 7, 9, 2, 1, 1]
   },
   "statusBreakdown": {
-    "pendingCustomer": 20,
+    "pendingCustomer": 19,
     "onHold": 13,
-    "open": 22,
+    "open": 23,
     "backlog": 0,
     "workInProgress": 0,
     "escalated": 14
   },
   "workload": {
-    "count": 22,
+    "count": 23,
     "level": "ELEVATED",
     "color": "yellow"
   },
@@ -31,5 +31,5 @@
     "level": "CRITICAL",
     "color": "red"
   },
-  "presence": [{"name": "Jona Monette", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 4}, {"name": "Levi Lawson", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 2}, {"name": "Jake Tiffany", "availability": "Away", "activity": "OutOfOffice", "outOfOffice": true, "assignedActionable": 4}, {"name": "Hyrum Heelis", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 9}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 13}]
+  "presence": [{"name": "Jona Monette", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 4}, {"name": "Levi Lawson", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 2}, {"name": "Jake Tiffany", "availability": "Away", "activity": "OutOfOffice", "outOfOffice": true, "assignedActionable": 4}, {"name": "Hyrum Heelis", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 9}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 12}]
 }
