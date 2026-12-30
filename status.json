@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T21:11:01Z",
+  "lastUpdated": "2026-12-30T21:12:01Z",
   "stats": {
     "created14d": 119,
     "created28d": 340,
@@ -16,20 +16,20 @@
   "statusBreakdown": {
     "pendingCustomer": 18,
     "onHold": 17,
-    "open": 12,
+    "open": 10,
     "backlog": 0,
-    "workInProgress": 2,
-    "escalated": 14
+    "workInProgress": 1,
+    "escalated": 17
   },
   "workload": {
-    "count": 14,
+    "count": 11,
     "level": "NORMAL",
     "color": "green"
   },
   "sysadminWorkload": {
-    "count": 14,
+    "count": 17,
     "level": "CRITICAL",
     "color": "red"
   },
-  "presence": [{"name": "Jona Monette", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 5}, {"name": "Levi Lawson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Jake Tiffany", "availability": "Away", "activity": "OutOfOffice", "outOfOffice": true, "assignedActionable": 4}, {"name": "Hyrum Heelis", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 9}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 4}]
+  "presence": [{"name": "Jona Monette", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 2}, {"name": "Levi Lawson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 1}, {"name": "Jake Tiffany", "availability": "Away", "activity": "OutOfOffice", "outOfOffice": true, "assignedActionable": 4}, {"name": "Hyrum Heelis", "availability": "Away", "activity": "Away", "outOfOffice": false, "assignedActionable": 9}, {"name": "Ian Johnson", "availability": "Available", "activity": "Available", "outOfOffice": false, "assignedActionable": 4}]
 }
