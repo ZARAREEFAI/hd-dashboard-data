@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-30T22:02:00Z",
+  "lastUpdated": "2026-12-30T22:03:00Z",
   "stats": {
     "created14d": 115,
     "created28d": 337,
     "resolved14d": 127,
     "resolved28d": 340,
-    "actionable": 22,
+    "actionable": 23,
     "pendingOnHold": 41
   },
   "trend": {
@@ -19,7 +19,7 @@
     "open": 4,
     "backlog": 0,
     "workInProgress": 1,
-    "escalated": 17
+    "escalated": 18
   },
   "workload": {
     "count": 5,
@@ -27,7 +27,7 @@
     "color": "green"
   },
   "sysadminWorkload": {
-    "count": 17,
+    "count": 18,
     "level": "CRITICAL",
     "color": "red"
   },
